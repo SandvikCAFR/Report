@@ -1,4 +1,4 @@
-const CACHE = 'sandvik-cafr-offline-v6';
+const CACHE = 'sandvik-cafr-offline-v7';
 
 const CORE = [
   './',
